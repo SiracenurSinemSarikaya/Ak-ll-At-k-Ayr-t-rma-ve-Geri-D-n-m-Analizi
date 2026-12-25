@@ -7,9 +7,9 @@ Amaçlarımız
 -Kullanılan Veri Seti
 Projede, TrashNet veri seti temel alınarak atık görüntülerinin sınıflandırılması gerçekleştirilmiştir.
 
-Veri seti: TrashNet
+ Veri seti: TrashNet
 
-Kaynak:https://github.com/garythung/trashnet
+ Kaynak:https://github.com/garythung/trashnet
 
 <img width="934" height="392" alt="image" src="https://github.com/user-attachments/assets/d1b71191-4d9e-4bc6-bb61-15ff6da03d96" />
 <img width="911" height="304" alt="image" src="https://github.com/user-attachments/assets/bb5e165d-068d-4ead-bec6-73454c1e8ba7" />
