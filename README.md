@@ -4,3 +4,9 @@ Amaçlarımız
 - Atıkları türlerine göre sınıflandırmak.
 - Geri dönüşüm verilerini analiz etmek.
 - Çevre bilincini desteklemek:)
+-Kullanılan Veri Seti
+Projede, TrashNet veri seti temel alınarak atık görüntülerinin sınıflandırılması gerçekleştirilmiştir.
+
+Veri seti: TrashNet
+
+Kaynak: TrashNet – GitHub
