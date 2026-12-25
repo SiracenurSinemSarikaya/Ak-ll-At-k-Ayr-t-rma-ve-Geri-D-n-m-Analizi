@@ -9,4 +9,4 @@ Projede, TrashNet veri seti temel alınarak atık görüntülerinin sınıfland�
 
 Veri seti: TrashNet
 
-Kaynak: TrashNet – GitHub
+Kaynak:https://github.com/garythung/trashnet?utm_source=chatgpt.com
